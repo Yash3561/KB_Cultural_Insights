@@ -1,0 +1,305 @@
+{
+  "knowledge_base_version": "1.0",
+  "entries": [
+    {
+      "theme": "Communication Style",
+      "cultural_context_tag": "High-Context Communication",
+      "consideration_snippet": "In high-context communication styles, meaning is often conveyed implicitly through non-verbal cues, shared understanding, and the relationship between speakers, rather than through direct, explicit language. What is not said can be as important as what is said. Clients may use indirect language or storytelling to discuss sensitive topics. A direct 'no' may be seen as confrontational; instead, hesitation or qualified agreement might be used. This requires the therapist to be highly attuned to relational cues.",
+      "source_reference": "Hall, E. T. (1976). Beyond Culture.",
+      "clinical_prompts": [
+        "I want to make sure I'm fully understanding your perspective. If I ever miss something important, how would be the best way for you to let me know?",
+        "I'm sensing there might be more to this. Is there another way of looking at this situation that we haven't discussed yet?"
+      ]
+    },
+    {
+      "theme": "Communication Style",
+      "cultural_context_tag": "Low-Context Communication",
+      "consideration_snippet": "In low-context communication styles, meaning is conveyed primarily through explicit and direct language. The expectation is that speakers will say what they mean. Clarity, assertiveness, and directness are often valued. Clients from low-context backgrounds may expect a clear agenda, direct questions, and concrete, solution-oriented feedback. They might perceive a more indirect or metaphor-based therapeutic approach as vague or unhelpful.",
+      "source_reference": "Hall, E. T. (1976). Beyond Culture.",
+      "clinical_prompts": [
+        "To make sure we're on the same page, could we outline the key goals we want to achieve in today's session?",
+        "My understanding is that your main concern is [X]. Is that accurate, or is there a more direct way to state it?"
+      ]
+    },
+    {
+      "theme": "Family Structure",
+      "cultural_context_tag": "Collectivistic",
+      "consideration_snippet": "In collectivistic cultures, group identity and family harmony are prioritized over individual autonomy. An individual's identity is deeply defined by their role within the family and community. Decisions are often made with the family's welfare as the primary consideration. Therapeutic goals that focus solely on individual self-actualization without considering family context may feel alienating or create conflict. Concepts like confidentiality may also need to be discussed in the context of family involvement.",
+      "source_reference": "Hofstede, G. (2001). Culture's Consequences.",
+      "clinical_prompts": [
+        "How might this decision impact your family, and how important is their perspective to you as we consider your options?",
+        "When you think about this goal, who in your life is on this journey with you?"
+      ]
+    },
+    {
+      "theme": "Family Structure",
+      "cultural_context_tag": "Individualistic",
+      "consideration_snippet": "In individualistic cultures, personal autonomy, self-reliance, and individual achievement are highly valued. A person's identity is primarily seen as separate from the group. Individual rights, goals, and preferences are expected to take precedence. Clients from individualistic backgrounds are often comfortable focusing on personal growth, self-discovery, and individual goals. The therapeutic relationship is often viewed as a private space for individual exploration.",
+      "source_reference": "Hofstede, G. (2001). Culture's Consequences.",
+      "clinical_prompts": [
+        "When you think about your own personal goals, separate from anyone else's expectations, what feels most important to you right now?",
+        "What does 'personal success' look like for you in this situation?"
+      ]
+    },
+    {
+      "theme": "Help-Seeking Behavior",
+      "cultural_context_tag": "Stigma & Shame",
+      "consideration_snippet": "In many cultures, mental health issues are highly stigmatized and can be a source of shame for both the individual and their family. Seeking therapy may be viewed as a sign of personal weakness or a failure of family support. Clients may present with physical symptoms (somaticization) like headaches or stomach pain rather than emotional distress, as this can be a more acceptable way to express suffering. They may need significant assurance of confidentiality before disclosing fully.",
+      "source_reference": "Sue, D. W., & Sue, D. (2016). Counseling the Culturally Diverse: Theory and Practice.",
+      "clinical_prompts": [
+        "I want to acknowledge the courage it took for you to come in today. What has this experience been like for you so far?",
+        "In your community, how are these kinds of struggles typically viewed or handled?"
+      ]
+    },
+    {
+      "theme": "Emotional Expression",
+      "cultural_context_tag": "Emotional Restraint",
+      "consideration_snippet": "In some cultural contexts, emotional restraint and stoicism are valued as signs of maturity and strength. Openly expressing vulnerable emotions may be seen as improper, indulgent, or burdensome to others. This can be misinterpreted by therapists as a client being 'resistant' or 'flat' in affect. It is crucial to respect this style and not push for immediate, intense emotional disclosure, which can be shaming. Trust-building allows emotions to emerge at a culturally and personally congruent pace.",
+      "source_reference": "Matsumoto, D. (Ed.). (2001). The Handbook of Culture and Psychology.",
+      "clinical_prompts": [
+        "People have many different ways of handling difficult feelings. What is your own way of dealing with things when you feel overwhelmed?",
+        "What was it like in your family growing up when someone was sad or upset?"
+      ]
+    },
+    {
+      "theme": "Time Orientation",
+      "cultural_context_tag": "Polychronic & Past-Oriented",
+      "consideration_snippet": "In polychronic and past-oriented cultures, time is often viewed as fluid, circular, and relational. Punctuality may be less important than completing a social interaction. The past—including ancestry and history—provides crucial context for understanding the present. A therapeutic approach that is too rigidly focused on future goals or strict timelines may feel disconnected or dismissive of the client's need to process and honor their past.",
+      "source_reference": "Kluckhohn, F. R., & Strodtbeck, F. L. (1961). Variations in Value Orientations.",
+      "clinical_prompts": [
+        "It sounds like this issue has a long history. Could you tell me more about the story of how this came to be?",
+        "To fully understand your situation now, what is most important for me to know about your past or your family's history?"
+      ]
+    },
+    {
+      "theme": "Health & Healing",
+      "cultural_context_tag": "Holistic & Spiritual View",
+      "consideration_snippet": "Many cultures view health holistically, seeing an inseparable connection between the mind, body, spirit, and community. Problems may be understood through a spiritual or religious lens, and healing may involve practices like prayer, meditation, or consultation with traditional healers. It is crucial for therapists to respect these beliefs and integrate them into the treatment plan as a source of strength, rather than viewing them as separate from the 'psychological' issue.",
+      "source_reference": "Sue, D. W., & Sue, D. (2016). Counseling the Culturally Diverse: Theory and Practice.",
+      "clinical_prompts": [
+        "What are the sources of strength or belief that you draw on when you face challenges like this?",
+        "Are there any traditional or spiritual practices that have been helpful to you or your family in the past?"
+      ]
+    },
+    {
+      "theme": "Power Dynamics",
+      "cultural_context_tag": "High Power Distance",
+      "consideration_snippet": "In cultures with high power distance, hierarchical relationships are accepted and expected. Deference to authority figures, including doctors and therapists, is common. A client may view the therapist as an expert who will provide direct advice. They may be hesitant to ask questions or challenge the therapist, as this might be perceived as disrespectful. The therapist should gently empower the client to share their own perspective and ensure goals are truly collaborative.",
+      "source_reference": "Hofstede, G. (2001). Culture's Consequences.",
+      "clinical_prompts": [
+        "I have some ideas, but you are the expert on your own life. What are your thoughts on what the next best step might be for you?",
+        "It's really important for me to know if my suggestions feel right to you. Is it okay if I check in from time to time to make sure we are on the right track together?"
+      ]
+    },
+    {
+      "theme": "Social Identity",
+      "cultural_context_tag": "Systemic Oppression & Microaggressions",
+      "consideration_snippet": "For clients from marginalized or minority groups, experiences of racism, discrimination, and systemic oppression are often a chronic source of stress and can significantly impact mental health. These experiences may not always be presented as the 'main problem' but can be an underlying factor in anxiety, depression, and trauma. Attributing a client's distress solely to internal psychological factors without considering the socio-political context is a form of invalidation.",
+      "source_reference": "Sue, D. W. (2010). Microaggressions in Everyday Life.",
+      "clinical_prompts": [
+        "Beyond what we've discussed, are there any other pressures or stresses from the outside world that are weighing on you right now?",
+        "What has it been like for you to navigate [work/school/healthcare] as someone with your background and identity?"
+      ]
+    },
+    {
+      "theme": "Concept of Self",
+      "cultural_context_tag": "Interdependent Self",
+      "consideration_snippet": "In cultural contexts emphasizing an interdependent self, identity is viewed as fundamentally connected to others and social roles. 'Self' is defined by relationships (e.g., as a son, a mother, a community member). In therapy, concepts like 'self-care' or 'individuation' may be interpreted as selfish or isolating. Healthy functioning is seen as maintaining harmony and fulfilling relational obligations, not necessarily achieving personal autonomy. Therapeutic goals should be framed collaboratively, considering how they benefit the client's key relationships.",
+      "source_reference": "Markus, H. R., & Kitayama, S. (1991). Culture and the self.",
+      "clinical_prompts": [
+        "When you picture yourself feeling your best, who are the important people standing with you?",
+        "How can we work on this goal in a way that also honors your important relationships and responsibilities?"
+      ]
+    },
+    {
+      "theme": "Locus of Control",
+      "cultural_context_tag": "External Locus of Control",
+      "consideration_snippet": "Some cultural worldviews emphasize an external locus of control, where life events are seen as influenced by fate, destiny, or powerful external systems (e.g., systemic oppression). This is not a sign of passivity, but a realistic appraisal of the world from a particular cultural lens. In therapy, pushing a client to adopt a purely internal locus of control ('you are 100% in charge of your destiny') can be invalidating. It's more effective to work within their worldview, exploring the dialectic of what they can control versus what they must accept or navigate.",
+      "source_reference": "Sue, D. W., & Sue, D. (2016). Counseling the Culturally Diverse: Theory and Practice.",
+      "clinical_prompts": [
+        "In this difficult situation, what parts feel like they are up to you, and what parts feel like they are in the hands of something bigger?",
+        "Given all the things you cannot control, what is one small step that is within your power to take this week?"
+      ]
+    },
+    {
+      "theme": "Views on Gender Roles",
+      "cultural_context_tag": "Traditional Gender Roles",
+      "consideration_snippet": "In cultures with more traditional or complementary gender roles, there are often distinct and deeply held expectations for the behaviors and responsibilities of men and women. These roles can be a source of identity, stability, and pride. In therapy, a client's distress may be linked to a perceived failure to live up to these roles, or from conflict arising when their personal desires clash with these expectations. It is crucial for the therapist to explore the specific meaning and value the client attaches to these roles with curiosity and respect.",
+      "source_reference": "Hofstede, G. (2001). Culture's Consequences.",
+      "clinical_prompts": [
+        "In your family or community, what are the important things that people expect from a man/woman/husband/wife?",
+        "How do those expectations fit or not fit with your own personal feelings about this situation?"
+      ]
+    },
+    {
+      "theme": "Social Identity",
+      "cultural_context_tag": "Immigration & Acculturation",
+      "consideration_snippet": "Immigrant clients are often navigating the complex process of acculturation, balancing the values of their culture of origin with those of their new host culture. This can create significant stress, identity confusion, and intergenerational conflict within families where children acculturate at a different pace than parents. The therapist should assess the client's level of acculturation and any related stressors, validating the difficulty of navigating multiple cultural worlds.",
+      "source_reference": "Berry, J. W. (1997). Immigration, acculturation, and adaptation.",
+      "clinical_prompts": [
+        "What are some of the things you value most from your culture of origin? What are some of the things you appreciate about your new culture?",
+        "What has it been like to navigate the differences between those two worlds?"
+      ]
+    },
+    {
+      "theme": "Health & Healing",
+      "cultural_context_tag": "Somaticization of Distress",
+      "consideration_snippet": "Somaticization is the expression of psychological distress through physical symptoms. In some cultures where direct emotional disclosure is stigmatized, it is a common and valid way of communicating suffering. Clients may present with headaches, fatigue, or stomach issues as their primary complaint. It is crucial for the therapist to validate these physical experiences and gently explore their potential connection to life stressors, rather than dismissing them or immediately interpreting them as 'just in their head.'",
+      "source_reference": "Kirmayer, L. J., & Young, A. (1998). Culture and somatization.",
+      "clinical_prompts": [
+        "Thank you for sharing about these physical symptoms. They sound very difficult. I'm wondering, have you noticed if these feelings get worse or better depending on what else is going on in your life?",
+        "When this physical feeling is at its strongest, what is your emotional state like?"
+      ]
+    },
+    {
+        "theme": "Power Dynamics",
+        "cultural_context_tag": "Respect for Elders",
+        "consideration_snippet": "In many cultures, respecting elders is a paramount virtue. This can impact family therapy dynamics, decision-making, and a client's willingness to express needs that conflict with an elder's wishes. A younger client may show extreme deference to a parent or grandparent in session. A therapist suggesting individualistic goals that challenge an elder's authority may inadvertently create significant conflict for the client. Interventions should be framed in a way that honors this value while still empowering the client.",
+        "source_reference": "Kim, B. S. K., & Omizo, M. M. (2003). Asian and European American cultural values.",
+        "clinical_prompts": [
+          "How can we approach this in a way that respects your parents' perspective while also honoring your own needs?",
+          "What is the most respectful way to have a conversation with your elders about this difficult topic?"
+        ]
+    },
+    {
+        "theme": "Social Identity",
+        "cultural_context_tag": "Intersectionality",
+        "consideration_snippet": "Intersectionality is the concept that various aspects of a person's social and political identity (e.g., race, gender, class, sexual orientation, disability) combine to create unique experiences of discrimination and privilege. A client is never just one thing. For example, the experience of a Black, queer woman is distinct from that of a Black, heterosexual man. The therapist must be mindful not to view the client through a single cultural lens, but to appreciate how their intersecting identities shape their worldview and presenting problems.",
+        "source_reference": "Crenshaw, K. (1989). Demarginalizing the Intersection of Race and Sex.",
+        "clinical_prompts": [
+          "You've shared about your experience as [Identity A]. I'm wondering how that also intersects with your experience as [Identity B]?",
+          "Of all the parts of your identity, which ones feel most important to you in this moment?"
+        ]
+    },
+    {
+        "theme": "Help-Seeking Behavior",
+        "cultural_context_tag": "Preference for Action-Oriented Therapy",
+        "consideration_snippet": "Some cultural backgrounds may foster a pragmatic, action-oriented approach to problem-solving. Clients from these backgrounds may prefer concrete, skills-based therapies (like CBT or SFT) over insight-oriented or psychodynamic approaches that feel too abstract or passive. They may be looking for clear advice, strategies, and homework. A therapist who is too non-directive may be perceived as unhelpful. It is important to collaboratively set a therapeutic agenda that balances skill-building with exploration.",
+        "source_reference": "Sue, D. W., & Sue, D. (2016). Counseling the Culturally Diverse: Theory and Practice.",
+        "clinical_prompts": [
+          "What would be the most helpful thing for you to walk away with from our session today?",
+          "Are you looking more for a space to explore your feelings, or for concrete strategies to try, or a mix of both?"
+        ]
+    },
+    {
+        "theme": "Communication Style",
+        "cultural_context_tag": "Use of Silence",
+        "consideration_snippet": "The meaning of silence varies significantly across cultures. In some Western cultures, silence can be perceived as uncomfortable, a sign of resistance, or a void to be filled. In many other cultures (including some Indigenous and East Asian contexts), silence can be a sign of respect, thoughtfulness, or a way to process information. A therapist who is uncomfortable with silence may interrupt a client's process or misinterpret their engagement level. It's crucial to allow for comfortable silences and to gently check in on their meaning for the client.",
+        "source_reference": "Hays, P. A. (2016). Addressing cultural complexities in practice.",
+        "clinical_prompts": [
+          "(After a period of silence) 'What's coming up for you in this quiet moment?'",
+          "'I want to give you the space you need to think. Please take all the time you need.'"
+        ]
+    },
+    {
+        "theme": "Social Identity",
+        "cultural_context_tag": "LGBTQ+ Identity in Cultural Context",
+        "consideration_snippet": "For LGBTQ+ clients, their experience is deeply shaped by the cultural context in which they live. In some collectivistic or religiously conservative cultures, non-heteronormative identities can be a source of extreme family conflict, rejection, and shame. A client may be navigating the difficult process of integrating their sexual/gender identity with their cultural/racial identity. The therapist must be careful not to impose a Western, individualistic 'coming out' narrative, and should instead explore what safety, identity, and community mean for that specific individual within their unique cultural context.",
+        "source_reference": "Fukuyama, M. A., & Bivens, D. (2020). Multicultural and Social Justice Counseling Competencies.",
+        "clinical_prompts": [
+          "What has it been like for you to navigate your identity as [X] within your family and community?",
+          "What does a 'safe' and 'authentic' life look like for you, and who are the people you feel you can share all parts of yourself with?"
+        ]
+    },
+    {
+        "theme": "Time Orientation",
+        "cultural_context_tag": "Monochronic & Future-Oriented",
+        "consideration_snippet": "In monochronic and future-oriented cultures, time is viewed as linear, sequential, and a finite resource that can be 'wasted' or 'saved.' Punctuality, scheduling, and efficiency are highly valued. The focus is on setting future goals and planning steps to achieve them. Clients from this background are often very receptive to structured, goal-oriented therapies. They may, however, struggle with mindfulness-based approaches that emphasize being in the present moment, or with therapies that require extensive exploration of the past.",
+        "source_reference": "Kluckhohn, F. R., & Strodtbeck, F. L. (1961). Variations in Value Orientations.",
+        "clinical_prompts": [
+          "Let's set a clear agenda for today. What are the 1-2 most important things we can accomplish in our time together?",
+          "Now that we've defined your long-term goal, what is the first small, concrete step you can take this week to move towards it?"
+        ]
+    },
+    {
+        "theme": "Health & Healing",
+        "cultural_context_tag": "Attribution of Causality",
+        "consideration_snippet": "Cultures differ in how they attribute the cause of mental distress. A Western biomedical model often points to neurochemical imbalances or individual psychology. Other cultural models may attribute distress to spiritual causes (e.g., spirits, karma), social causes (e.g., disconnection from community, social injustice), or moral causes. Understanding the client's 'explanatory model' of their problem is essential for a strong therapeutic alliance. Imposing a purely psychological model on a client who believes their problem is spiritual can be highly invalidating.",
+        "source_reference": "Kleinman, A. (1988). The Illness Narratives.",
+        "clinical_prompts": [
+          "In your own words, where do you think this problem comes from?",
+          "Have you or your family had ideas about what might be causing these difficulties?"
+        ]
+    },
+    {
+        "theme": "Emotional Expression",
+        "cultural_context_tag": "Expressive & Affective",
+        "consideration_snippet": "In some cultural contexts (e.g., some Latin American or Mediterranean cultures), open, expressive, and passionate emotional communication is the norm and is valued as a sign of authenticity and engagement. This can include variations in vocal tone, physical proximity, and gesturing. A therapist from a more restrained cultural background might misinterpret this expressiveness as 'escalation,' 'drama,' or a sign of pathology. It is vital to differentiate between a culturally normative communication style and genuine clinical dysregulation.",
+        "source_reference": "Hofstede, G. (2001). Culture's Consequences.",
+        "clinical_prompts": [
+          "Thank you for sharing your feelings so openly with me. It helps me understand the passion and importance of this issue for you.",
+          "As you feel this emotion strongly right now, what is the most important thing you want me to hear?"
+        ]
+    },
+    {
+        "theme": "Social Identity",
+        "cultural_context_tag": "Model Minority Myth",
+        "consideration_snippet": "The 'model minority' myth is a stereotype often applied to Asian Americans, which portrays them as uniformly successful, intelligent, and hardworking. While seemingly positive, this stereotype is harmful. It creates immense pressure to succeed, can lead to shame and hiding of struggles, and invalidates the very real mental health challenges and systemic barriers that individuals face. A therapist must be careful not to hold these implicit biases, and should actively create space for clients to discuss feelings of failure, anxiety, and pressure without judgment.",
+        "source_reference": "Sue, D. W., et al. (2007). Racial microaggressions in everyday life.",
+        "clinical_prompts": [
+          "There can often be a lot of external and internal pressure to be successful. What has that pressure been like for you?",
+          "Beyond the successes that everyone sees, what are the struggles that are harder for you to talk about?"
+        ]
+    },
+    {
+        "theme": "Power Dynamics",
+        "cultural_context_tag": "Low Power Distance & Egalitarian",
+        "consideration_snippet": "In cultures with low power distance, egalitarian relationships are valued, and authority figures are expected to be approachable and consultative. Clients from these backgrounds expect to be treated as equals in the therapeutic relationship. They will likely be comfortable asking questions, challenging the therapist's interpretations, and actively co-creating the treatment plan. A therapist who is too formal, distant, or authoritative may be perceived as arrogant or unhelpful. A collaborative, transparent style is typically most effective.",
+        "source_reference": "Hofstede, G. (2001). Culture's Consequences.",
+        "clinical_prompts": [
+          "My perspective is just one way of looking at this. How does what I'm saying land with you? Does it fit, or do you see it differently?",
+          "What are your thoughts on how we should approach our work together? I want this to be a true collaboration."
+        ]
+    },
+    {
+        "theme": "Social Identity",
+        "cultural_context_tag": "Disability Identity in Cultural Context",
+        "consideration_snippet": "The experience of disability is shaped by cultural context. Some cultures may view disability as a source of shame or a spiritual failing, leading to isolation. Others may have strong communal support systems. A client's identity as a disabled person intersects with their other cultural identities. The therapist must avoid making assumptions and explore the specific meaning of the disability for the client and their community, addressing both internalized ableism and external systemic barriers (like accessibility issues or discrimination).",
+        "source_reference": "Goodley, D. (2016). Disability Studies: An Interdisciplinary Introduction.",
+        "clinical_prompts": [
+          "What has your experience been like navigating the world with your disability, especially within your community?",
+          "Beyond any challenges, are there any strengths or perspectives that your experience with disability has given you?"
+        ]
+    },
+    {
+        "theme": "Family Structure",
+        "cultural_context_tag": "Kinship & Fictive Kin",
+        "consideration_snippet": "In many cultures (e.g., many Black, Indigenous, and Latinx communities), the concept of 'family' extends beyond the nuclear, biological unit. 'Kinship' networks can include extended relatives (aunts, cousins) and 'fictive kin' (close family friends, church members) who hold significant roles and responsibilities. When discussing 'family,' a therapist should be careful not to assume a nuclear family structure. It is crucial to ask who the client considers to be family and to understand the roles these individuals play in their support system.",
+        "source_reference": "Boyd-Franklin, N. (2003). Black Families in Therapy.",
+        "clinical_prompts": [
+          "When you think of 'family,' who are the people who come to mind?",
+          "Who are the key people in your life that you lean on for support?"
+        ]
+    },
+    {
+        "theme": "Help-Seeking Behavior",
+        "cultural_context_tag": "Mistrust of Medical/Mental Health Systems",
+        "consideration_snippet": "For many minority and marginalized communities (e.g., Black, Indigenous), there is a history of systemic mistreatment, exploitation, and neglect by medical and mental health systems (e.g., Tuskegee experiment). This has resulted in a well-founded and culturally transmitted mistrust. A client's hesitation, skepticism, or 'non-compliance' may not be individual resistance, but a protective stance rooted in historical and ongoing systemic injustice. Building trust requires transparency, consistency, cultural humility, and acknowledging the validity of this mistrust.",
+        "source_reference": "Smedley, B. D., Stith, A. Y., & Nelson, A. R. (Eds.). (2003). Unequal Treatment.",
+        "clinical_prompts": [
+          "It's understandable that many people have reasons not to fully trust healthcare systems. What have your own experiences been like?",
+          "It's my responsibility to earn your trust. Please let me know if there's anything I can do to make this feel like a safer and more transparent space for you."
+        ]
+    },
+    {
+        "theme": "Social Identity",
+        "cultural_context_tag": "Colorism",
+        "consideration_snippet": "Colorism is a form of prejudice or discrimination in which people are treated differently based on the social meanings attached to skin color, typically favoring lighter skin. This can occur *within* racial or ethnic groups, not just between them. It can have a profound impact on self-esteem, identity, and feelings of belonging. A therapist should be aware that skin tone can be a significant factor in a client's experience of privilege or oppression, even within their own cultural community.",
+        "source_reference": "Hunter, M. (2007). The persistent problem of colorism.",
+        "clinical_prompts": [
+          "Within your own community, what were the messages you received about skin tone growing up?",
+          "How has your own skin color impacted how you've moved through the world?"
+        ]
+    },
+    {
+        "theme": "Emotional Expression",
+        "cultural_context_tag": "Historical & Intergenerational Trauma",
+        "consideration_snippet": "Historical and intergenerational trauma refers to the cumulative emotional and psychological wounding that is transmitted across generations within a community that has experienced massive group trauma (e.g., slavery, genocide, colonization). This can manifest in individuals as heightened anxiety, depression, substance use, and difficulty with emotional regulation, even if they did not personally experience the original trauma. A therapist should consider whether a client's symptoms might be connected to a larger, unresolved collective trauma that is part of their cultural inheritance.",
+        "source_reference": "Brave Heart, M. Y. H. (2003). The historical trauma response among natives.",
+        "clinical_prompts": [
+          "How has your family's and your community's history impacted the way your family deals with hardship today?",
+          "What are the stories of survival and resilience that have been passed down through your generations?"
+        ]
+    }
+  ]
+}
